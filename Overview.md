@@ -1,7 +1,7 @@
 # PDF Agile Overview
 
 <p align="center">
-  <img src="https://github.com/yourname/pdf-agile/assets/logo.png" width="160" alt="PDF Agile Logo"/>
+  <img src="https://github.com/yourname/pdf-agile/assets/EN-2.png" width="160" alt="PDF Agile Logo"/>
 </p>
 
 **PDF Agile** is a professional PDF editor and converter designed for individuals and teams who want to manage PDFs efficiently.  
