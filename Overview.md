@@ -1,7 +1,7 @@
 # PDF Agile Overview
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pdfagile/pdf-agile/main/assets/logo.png" width="160" alt="PDF Agile Logo"/>
+  <img src="https://raw.githubusercontent.com/AuroraPDF-Official-PDFagile-Docs/pdf-agile/main/assets/logo.png" width="160" alt="PDF Agile Logo"/>
 </p>
 
 **PDF Agile** is a professional PDF editor and converter designed for individuals and teams who want to manage PDFs efficiently.  
@@ -22,17 +22,16 @@ Key highlights:
 ## Example Screenshots
 
 ### Editing PDF
-![Edit Example](https://raw.githubusercontent.com/pdfagile/pdf-agile/main/assets/editing.png)
+![Edit Example](https://raw.githubusercontent.com/AuroraPDF-Official-PDFagile-Docs/pdf-agile/main/assets/editing.png)
 
 ### Converting PDFs
-![Convert Example](https://raw.githubusercontent.com/pdfagile/pdf-agile/main/assets/converting.png)
+![Convert Example](https://raw.githubusercontent.com/AuroraPDF-Official-PDFagile-Docs/pdf-agile/main/assets/converting.png)
 
 ### OCR (Scanned Documents)
-![OCR Example](https://raw.githubusercontent.com/pdfagile/pdf-agile/main/assets/ocr.png)
+![OCR Example](https://raw.githubusercontent.com/AuroraPDF-Official-PDFagile-Docs/pdf-agile/main/assets/ocr.png)
 
 ### Batch Processing
-![Batch Example](https://raw.githubusercontent.com/pdfagile/pdf-agile/main/assets/batch.png)
+![Batch Example](https://raw.githubusercontent.com/AuroraPDF-Official-PDFagile-Docs/pdf-agile/main/assets/batch.png)
 
 ### Forms & Signatures
-![Forms Example](https://raw.githubusercontent.com/pdfagile/pdf-agile/main/assets/forms.png)
-
+![Forms Example](https://raw.githubusercontent.com/AuroraPDF-Official-PDFagile-Docs/pdf-agile/main/assets/forms.png)
